@@ -1,0 +1,759 @@
+{
+  "captured_at_utc": "2026-12-12T07:34:41.324601+00:00",
+  "http_status": 200,
+  "endpoint": "/documents",
+  "query": "AI=(Q-9333-2016)",
+  "database": "WOS",
+  "page": 1,
+  "limit": 50,
+  "faculty_name_context": "Dr. Ms. Kalpana Sunil Thakre",
+  "search_mode": "WOS_RESEARCHER_ID",
+  "response_headers": {
+    "Date": "Sat, 12 Dec 2026 07:34:54 GMT",
+    "Content-Type": "application/json"
+  },
+  "response": {
+    "metadata": {
+      "total": 11,
+      "page": 1,
+      "limit": 50
+    },
+    "hits": [
+      {
+        "uid": "WOS:000255249000003",
+        "title": "Investigation of chloroform-methanol soluble wheat proteins and sphingolipids as potential dietary triggers of diabetes in BBdp rats",
+        "types": [
+          "Article"
+        ],
+        "sourceTypes": [
+          "Article"
+        ],
+        "source": {
+          "sourceTitle": "FOOD AND AGRICULTURAL IMMUNOLOGY",
+          "publishYear": 2008,
+          "publishMonth": "MAR",
+          "volume": "19",
+          "issue": "1",
+          "pages": {
+            "range": "25-48",
+            "begin": "25",
+            "end": "48",
+            "count": 24
+          }
+        },
+        "names": {
+          "authors": [
+            {
+              "displayName": "Thakare, Kalpana",
+              "wosStandard": "Thakare, K",
+              "researcherId": "Q-9333-2016"
+            },
+            {
+              "displayName": "Shi, Wenjuan",
+              "wosStandard": "Shi, WJ",
+              "researcherId": "QFU-6627-2026"
+            },
+            {
+              "displayName": "Barbeau, William E.",
+              "wosStandard": "Barbeau, WE",
+              "researcherId": "EMN-5005-2022"
+            },
+            {
+              "displayName": "Bassaganya-Riera, Josep",
+              "wosStandard": "Bassaganya-Riera, J",
+              "researcherId": "ELO-4442-2022"
+            },
+            {
+              "displayName": "Hontecillas, Raquel",
+              "wosStandard": "Hontecillas, R",
+              "researcherId": "DWR-7619-2022"
+            },
+            {
+              "displayName": "Scott, Fraser",
+              "wosStandard": "Scott, F",
+              "researcherId": "FVP-3842-2022"
+            }
+          ]
+        },
+        "links": {
+          "record": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=mmcoe-faculty-publication-tracker&SrcAuth=WosAPI&KeyUT=WOS:000255249000003&DestLinkType=FullRecord&DestApp=WOS_CPL",
+          "references": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=mmcoe-faculty-publication-tracker&SrcAuth=WosAPI&KeyUT=WOS:000255249000003&DestLinkType=CitedReferences&DestApp=WOS",
+          "related": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=mmcoe-faculty-publication-tracker&SrcAuth=WosAPI&KeyUT=WOS:000255249000003&DestLinkType=RelatedRecords&DestApp=WOS_CPL"
+        },
+        "citations": [],
+        "identifiers": {
+          "doi": "10.1080/09540100801915345",
+          "issn": "0954-0105",
+          "eissn": "1465-3443"
+        },
+        "keywords": {
+          "authorKeywords": [
+            "type I diabetes",
+            "BBdp rat",
+            "wheat gluten",
+            "sphingolipids",
+            "gliadin"
+          ]
+        }
+      },
+      {
+        "uid": "WOS:000398588700033",
+        "title": "Content Based Video Retrieval Using Integrated Feature Extraction and Personalization of Results",
+        "types": [
+          "Meeting"
+        ],
+        "sourceTypes": [
+          "Proceedings Paper"
+        ],
+        "source": {
+          "sourceTitle": "2015 IEEE INTERNATIONAL CONFERENCE ON INFORMATION PROCESSING (ICIP)",
+          "publishYear": 2015,
+          "pages": {
+            "range": "170-175",
+            "begin": "170",
+            "end": "175",
+            "count": 6
+          }
+        },
+        "names": {
+          "authors": [
+            {
+              "displayName": "Chivadshatti, Pradeep",
+              "wosStandard": "Chivadshatti, P",
+              "researcherId": "CJK-9867-2022"
+            },
+            {
+              "displayName": "Sadafale, Kishor",
+              "wosStandard": "Sadafale, K",
+              "researcherId": "DPC-7944-2022"
+            },
+            {
+              "displayName": "Thakare, Kalpana",
+              "wosStandard": "Thakare, K",
+              "researcherId": "Q-9333-2016"
+            }
+          ],
+          "bookEditors": [
+            {
+              "displayName": "Chopde, AM"
+            },
+            {
+              "displayName": "Vatti, R"
+            }
+          ]
+        },
+        "links": {
+          "record": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=mmcoe-faculty-publication-tracker&SrcAuth=WosAPI&KeyUT=WOS:000398588700033&DestLinkType=FullRecord&DestApp=WOS_CPL",
+          "references": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=mmcoe-faculty-publication-tracker&SrcAuth=WosAPI&KeyUT=WOS:000398588700033&DestLinkType=CitedReferences&DestApp=WOS",
+          "related": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=mmcoe-faculty-publication-tracker&SrcAuth=WosAPI&KeyUT=WOS:000398588700033&DestLinkType=RelatedRecords&DestApp=WOS_CPL"
+        },
+        "citations": [],
+        "identifiers": {
+          "eisbn": "978-1-4673-7758-4"
+        },
+        "keywords": {
+          "authorKeywords": [
+            "CBVR",
+            "Feature Extraction",
+            "Video Retrieval",
+            "Video Segmentation",
+            "OCR",
+            "ASR tool",
+            "Re-ranking"
+          ]
+        }
+      },
+      {
+        "uid": "WOS:000375231600110",
+        "title": "Video Partitioning and Secured Keyframe Extraction of MPEG Video",
+        "types": [
+          "Meeting"
+        ],
+        "sourceTypes": [
+          "Proceedings Paper"
+        ],
+        "source": {
+          "sourceTitle": "1ST INTERNATIONAL CONFERENCE ON INFORMATION SECURITY & PRIVACY 2015",
+          "publishYear": 2016,
+          "volume": "78",
+          "pages": {
+            "range": "790-798",
+            "begin": "790",
+            "end": "798",
+            "count": 9
+          }
+        },
+        "names": {
+          "authors": [
+            {
+              "displayName": "Thakre, K. S.",
+              "wosStandard": "Thakre, KS",
+              "researcherId": "Q-9333-2016"
+            },
+            {
+              "displayName": "Rajurkar, A. M.",
+              "wosStandard": "Rajurkar, AM",
+              "researcherId": "JQI-9143-2023"
+            },
+            {
+              "displayName": "Manthalkar, R. R.",
+              "wosStandard": "Manthalkar, RR",
+              "researcherId": "ABH-2074-2020"
+            }
+          ],
+          "bookEditors": [
+            {
+              "displayName": "Abraham, J"
+            },
+            {
+              "displayName": "Bhatnagar, V"
+            }
+          ]
+        },
+        "links": {
+          "record": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=mmcoe-faculty-publication-tracker&SrcAuth=WosAPI&KeyUT=WOS:000375231600110&DestLinkType=FullRecord&DestApp=WOS_CPL",
+          "references": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=mmcoe-faculty-publication-tracker&SrcAuth=WosAPI&KeyUT=WOS:000375231600110&DestLinkType=CitedReferences&DestApp=WOS",
+          "related": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=mmcoe-faculty-publication-tracker&SrcAuth=WosAPI&KeyUT=WOS:000375231600110&DestLinkType=RelatedRecords&DestApp=WOS_CPL"
+        },
+        "citations": [],
+        "identifiers": {
+          "doi": "10.1016/j.procs.2016.02.058",
+          "issn": "1877-0509",
+          "eisbn": "*****************"
+        },
+        "keywords": {
+          "authorKeywords": [
+            "Video Partitioning",
+            "Keyframe Extraction",
+            "Content Based Video Retrieval"
+          ]
+        }
+      },
+      {
+        "uid": "WOS:000640081000056",
+        "title": "PCOcare: PCOS Detection and Prediction using Machine Learning Algorithms",
+        "types": [
+          "Article"
+        ],
+        "sourceTypes": [
+          "Article"
+        ],
+        "source": {
+          "sourceTitle": "BIOSCIENCE BIOTECHNOLOGY RESEARCH COMMUNICATIONS",
+          "publishYear": 2020,
+          "volume": "13",
+          "issue": "14",
+          "specialIssue": "SI",
+          "pages": {
+            "range": "240-244",
+            "begin": "240",
+            "end": "244",
+            "count": 5
+          }
+        },
+        "names": {
+          "authors": [
+            {
+              "displayName": "Thakre, Vaidehi",
+              "wosStandard": "Thakre, V",
+              "researcherId": "ECA-2344-2022"
+            },
+            {
+              "displayName": "Vedpathak, Shreyas",
+              "wosStandard": "Vedpathak, S",
+              "researcherId": "EFC-4411-2022"
+            },
+            {
+              "displayName": "Thakre, Kalpana",
+              "wosStandard": "Thakre, K",
+              "researcherId": "Q-9333-2016"
+            },
+            {
+              "displayName": "Sonawani, Shilpa",
+              "wosStandard": "Sonawani, S",
+              "researcherId": "AAR-2156-2020"
+            }
+          ]
+        },
+        "links": {
+          "record": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=mmcoe-faculty-publication-tracker&SrcAuth=WosAPI&KeyUT=WOS:000640081000056&DestLinkType=FullRecord&DestApp=WOS_CPL",
+          "references": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=mmcoe-faculty-publication-tracker&SrcAuth=WosAPI&KeyUT=WOS:000640081000056&DestLinkType=CitedReferences&DestApp=WOS",
+          "related": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=mmcoe-faculty-publication-tracker&SrcAuth=WosAPI&KeyUT=WOS:000640081000056&DestLinkType=RelatedRecords&DestApp=WOS_CPL"
+        },
+        "citations": [],
+        "identifiers": {
+          "doi": "10.21786/bbrc/13.14/56",
+          "issn": "0974-6455"
+        },
+        "keywords": {
+          "authorKeywords": [
+            "Machine Learning",
+            "Polycystic Ovary Syndrome",
+            "Support Vector Machine",
+            "Logistic Regression",
+            "Random Forest Classifier",
+            "Gaussian Naive Bayes",
+            "Chi-Square"
+          ]
+        }
+      },
+      {
+        "uid": "WOS:000640081000067",
+        "title": "Prediction of Heart Disease using Machine Learning Algorithm",
+        "types": [
+          "Article"
+        ],
+        "sourceTypes": [
+          "Article"
+        ],
+        "source": {
+          "sourceTitle": "BIOSCIENCE BIOTECHNOLOGY RESEARCH COMMUNICATIONS",
+          "publishYear": 2020,
+          "volume": "13",
+          "issue": "14",
+          "specialIssue": "SI",
+          "pages": {
+            "range": "287-290",
+            "begin": "287",
+            "end": "290",
+            "count": 4
+          }
+        },
+        "names": {
+          "authors": [
+            {
+              "displayName": "Varale, Viraj S.",
+              "wosStandard": "Varale, VS",
+              "researcherId": "CET-3522-2022"
+            },
+            {
+              "displayName": "Thakre, Kalpana S.",
+              "wosStandard": "Thakre, KS",
+              "researcherId": "Q-9333-2016"
+            }
+          ]
+        },
+        "links": {
+          "record": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=mmcoe-faculty-publication-tracker&SrcAuth=WosAPI&KeyUT=WOS:000640081000067&DestLinkType=FullRecord&DestApp=WOS_CPL",
+          "references": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=mmcoe-faculty-publication-tracker&SrcAuth=WosAPI&KeyUT=WOS:000640081000067&DestLinkType=CitedReferences&DestApp=WOS",
+          "related": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=mmcoe-faculty-publication-tracker&SrcAuth=WosAPI&KeyUT=WOS:000640081000067&DestLinkType=RelatedRecords&DestApp=WOS_CPL"
+        },
+        "citations": [],
+        "identifiers": {
+          "doi": "10.21786/bbrc/13.14/67",
+          "issn": "0974-6455"
+        },
+        "keywords": {
+          "authorKeywords": [
+            "MACHINE LEARNING",
+            "HEART DISEASE",
+            "RANDOM FOREST",
+            "LOGISTIC REGRESSION",
+            "NAIVE BAYES",
+            "VOTING CLASSIFIER",
+            "CHI SQUARE METHOD",
+            "CLEVELAND DATASET",
+            "DECISION TREE",
+            "SUPPORT VECTOR MACHINE"
+          ]
+        }
+      },
+      {
+        "uid": "WOS:000837516800001",
+        "title": "Dynamic hidden feature space detection of noisy image set by weight binarization",
+        "types": [
+          "Article"
+        ],
+        "sourceTypes": [
+          "Article"
+        ],
+        "source": {
+          "sourceTitle": "SIGNAL IMAGE AND VIDEO PROCESSING",
+          "publishYear": 2023,
+          "publishMonth": "APR",
+          "volume": "17",
+          "issue": "3",
+          "pages": {
+            "range": "761-768",
+            "begin": "761",
+            "end": "768",
+            "count": 8
+          }
+        },
+        "names": {
+          "authors": [
+            {
+              "displayName": "Umadevi, K. S.",
+              "wosStandard": "Umadevi, KS",
+              "researcherId": "K-4313-2017"
+            },
+            {
+              "displayName": "Thakare, Kalpana Sunil",
+              "wosStandard": "Thakare, KS",
+              "researcherId": "Q-9333-2016"
+            },
+            {
+              "displayName": "Patil, Sonali",
+              "wosStandard": "Patil, S",
+              "researcherId": "JEG-8847-2023"
+            },
+            {
+              "displayName": "Raut, Roshani",
+              "wosStandard": "Raut, R",
+              "researcherId": "AAH-1773-2021"
+            },
+            {
+              "displayName": "Dwivedi, Atul Kumar",
+              "wosStandard": "Dwivedi, AK",
+              "researcherId": "AAI-6103-2020"
+            },
+            {
+              "displayName": "Haldorai, Anandakumar",
+              "wosStandard": "Haldorai, A",
+              "researcherId": "K-5289-2013"
+            }
+          ]
+        },
+        "links": {
+          "record": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=mmcoe-faculty-publication-tracker&SrcAuth=WosAPI&KeyUT=WOS:000837516800001&DestLinkType=FullRecord&DestApp=WOS_CPL",
+          "references": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=mmcoe-faculty-publication-tracker&SrcAuth=WosAPI&KeyUT=WOS:000837516800001&DestLinkType=CitedReferences&DestApp=WOS",
+          "related": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=mmcoe-faculty-publication-tracker&SrcAuth=WosAPI&KeyUT=WOS:000837516800001&DestLinkType=RelatedRecords&DestApp=WOS_CPL"
+        },
+        "citations": [],
+        "identifiers": {
+          "doi": "10.1007/s11760-022-02284-2",
+          "issn": "1863-1703",
+          "eissn": "1863-1711"
+        },
+        "keywords": {
+          "authorKeywords": [
+            "Feature extraction",
+            "Noise reduction",
+            "Binarization",
+            "Kernel-based fuzzy c-means (KF-CM)"
+          ]
+        }
+      },
+      {
+        "uid": "WOS:000914888400001",
+        "title": "Continuous quality control evaluation during manufacturing using supervised learning algorithm for Industry 4.0",
+        "types": [
+          "Article",
+          "Early Access"
+        ],
+        "sourceTypes": [
+          "Article",
+          "Early Access"
+        ],
+        "source": {
+          "sourceTitle": "INTERNATIONAL JOURNAL OF ADVANCED MANUFACTURING TECHNOLOGY",
+          "publishYear": 2023,
+          "publishMonth": "JAN 18",
+          "pages": {
+            "count": 10
+          }
+        },
+        "names": {
+          "authors": [
+            {
+              "displayName": "Shafiq, Muhammad",
+              "wosStandard": "Shafiq, M",
+              "researcherId": "ABI-8393-2020"
+            },
+            {
+              "displayName": "Thakre, Kalpana",
+              "wosStandard": "Thakre, K",
+              "researcherId": "Q-9333-2016"
+            },
+            {
+              "displayName": "Krishna, Kalluri Rama",
+              "wosStandard": "Krishna, KR",
+              "researcherId": "KGL-5505-2024"
+            },
+            {
+              "displayName": "Robert, Noel Jeygar",
+              "wosStandard": "Robert, NJ",
+              "researcherId": "IGJ-3903-2023"
+            },
+            {
+              "displayName": "Kuruppath, Ashok",
+              "wosStandard": "Kuruppath, A",
+              "researcherId": "AAI-4443-2020"
+            },
+            {
+              "displayName": "Kumar, Devendra",
+              "wosStandard": "Kumar, D",
+              "researcherId": "JPR-2506-2023"
+            }
+          ]
+        },
+        "links": {
+          "record": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=mmcoe-faculty-publication-tracker&SrcAuth=WosAPI&KeyUT=WOS:000914888400001&DestLinkType=FullRecord&DestApp=WOS_CPL",
+          "references": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=mmcoe-faculty-publication-tracker&SrcAuth=WosAPI&KeyUT=WOS:000914888400001&DestLinkType=CitedReferences&DestApp=WOS",
+          "related": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=mmcoe-faculty-publication-tracker&SrcAuth=WosAPI&KeyUT=WOS:000914888400001&DestLinkType=RelatedRecords&DestApp=WOS_CPL"
+        },
+        "citations": [],
+        "identifiers": {
+          "doi": "10.1007/s00170-023-10847-x",
+          "issn": "0268-3768",
+          "eissn": "1433-3015"
+        },
+        "keywords": {
+          "authorKeywords": [
+            "Kernel function",
+            "Neural networks (NNs)",
+            "Quality control",
+            "Radial basis function (RBF)",
+            "Supervised learning method",
+            "Support vector machine (SVM)"
+          ]
+        }
+      },
+      {
+        "uid": "WOS:001193416900010",
+        "title": "Privacy preservation using optimized Federated Learning: A critical survey",
+        "types": [
+          "Article"
+        ],
+        "sourceTypes": [
+          "Article"
+        ],
+        "source": {
+          "sourceTitle": "INTELLIGENT DECISION TECHNOLOGIES-NETHERLANDS",
+          "publishYear": 2024,
+          "volume": "18",
+          "issue": "1",
+          "pages": {
+            "range": "135-149",
+            "begin": "135",
+            "end": "149",
+            "count": 15
+          }
+        },
+        "names": {
+          "authors": [
+            {
+              "displayName": "Narule, Yogita Sachin",
+              "wosStandard": "Narule, YS",
+              "researcherId": "HSE-8312-2023"
+            },
+            {
+              "displayName": "Thakre, Kalpana Sunil",
+              "wosStandard": "Thakre, KS",
+              "researcherId": "Q-9333-2016"
+            }
+          ]
+        },
+        "links": {
+          "record": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=mmcoe-faculty-publication-tracker&SrcAuth=WosAPI&KeyUT=WOS:001193416900010&DestLinkType=FullRecord&DestApp=WOS_CPL",
+          "references": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=mmcoe-faculty-publication-tracker&SrcAuth=WosAPI&KeyUT=WOS:001193416900010&DestLinkType=CitedReferences&DestApp=WOS",
+          "related": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=mmcoe-faculty-publication-tracker&SrcAuth=WosAPI&KeyUT=WOS:001193416900010&DestLinkType=RelatedRecords&DestApp=WOS_CPL"
+        },
+        "citations": [],
+        "identifiers": {
+          "doi": "10.3233/IDT-230104",
+          "issn": "1872-4981",
+          "eissn": "1875-8843"
+        },
+        "keywords": {
+          "authorKeywords": [
+            "FL",
+            "privacy-preservation",
+            "encryption",
+            "data privacy",
+            "decentralized data"
+          ]
+        }
+      },
+      {
+        "uid": "WOS:001267724000028",
+        "title": "Developing sentiment lexicon for Marathi : A comprehensive survey and analysis",
+        "types": [
+          "Article"
+        ],
+        "sourceTypes": [
+          "Article"
+        ],
+        "source": {
+          "sourceTitle": "JOURNAL OF INFORMATION & OPTIMIZATION SCIENCES",
+          "publishYear": 2024,
+          "publishMonth": "MAY",
+          "volume": "45",
+          "issue": "4",
+          "specialIssue": "SI",
+          "pages": {
+            "range": "1141-1152",
+            "begin": "1141",
+            "end": "1152",
+            "count": 12
+          }
+        },
+        "names": {
+          "authors": [
+            {
+              "displayName": "Kulkarni, Pallavi V.",
+              "wosStandard": "Kulkarni, PV",
+              "researcherId": "LYO-1728-2024"
+            },
+            {
+              "displayName": "Thakre, Kalpana S.",
+              "wosStandard": "Thakre, KS",
+              "researcherId": "Q-9333-2016"
+            }
+          ]
+        },
+        "links": {
+          "record": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=mmcoe-faculty-publication-tracker&SrcAuth=WosAPI&KeyUT=WOS:001267724000028&DestLinkType=FullRecord&DestApp=WOS_CPL",
+          "references": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=mmcoe-faculty-publication-tracker&SrcAuth=WosAPI&KeyUT=WOS:001267724000028&DestLinkType=CitedReferences&DestApp=WOS",
+          "related": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=mmcoe-faculty-publication-tracker&SrcAuth=WosAPI&KeyUT=WOS:001267724000028&DestLinkType=RelatedRecords&DestApp=WOS_CPL"
+        },
+        "citations": [],
+        "identifiers": {
+          "doi": "10.47974/JIOS-1698",
+          "issn": "0252-2667",
+          "eissn": "2169-0103"
+        },
+        "keywords": {
+          "authorKeywords": [
+            "Sentiment analysis",
+            "Natural language processing",
+            "Word embedding sentiment lexicon",
+            "Neural word embedding"
+          ]
+        }
+      },
+      {
+        "uid": "WOS:001398568100001",
+        "title": "Generative AI designs the next generation of smart materials from pixels to products",
+        "types": [
+          "Article",
+          "Early Access"
+        ],
+        "sourceTypes": [
+          "Article",
+          "Early Access"
+        ],
+        "source": {
+          "sourceTitle": "INTERNATIONAL JOURNAL OF ADVANCED MANUFACTURING TECHNOLOGY",
+          "publishYear": 2025,
+          "publishMonth": "JAN 14",
+          "pages": {
+            "count": 12
+          }
+        },
+        "names": {
+          "authors": [
+            {
+              "displayName": "Shafiq, Muhammad",
+              "wosStandard": "Shafiq, M",
+              "researcherId": "ABI-8393-2020"
+            },
+            {
+              "displayName": "Thakre, Kalpana",
+              "wosStandard": "Thakre, K",
+              "researcherId": "Q-9333-2016"
+            },
+            {
+              "displayName": "Pandurangan, Raji",
+              "wosStandard": "Pandurangan, R",
+              "researcherId": "ISS-0079-2023"
+            },
+            {
+              "displayName": "Lalitha, Regella Venkata Satya",
+              "wosStandard": "Lalitha, RVS",
+              "researcherId": "ITD-1161-2023"
+            }
+          ]
+        },
+        "links": {
+          "record": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=mmcoe-faculty-publication-tracker&SrcAuth=WosAPI&KeyUT=WOS:001398568100001&DestLinkType=FullRecord&DestApp=WOS_CPL",
+          "references": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=mmcoe-faculty-publication-tracker&SrcAuth=WosAPI&KeyUT=WOS:001398568100001&DestLinkType=CitedReferences&DestApp=WOS",
+          "related": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=mmcoe-faculty-publication-tracker&SrcAuth=WosAPI&KeyUT=WOS:001398568100001&DestLinkType=RelatedRecords&DestApp=WOS_CPL"
+        },
+        "citations": [],
+        "identifiers": {
+          "doi": "10.1007/s00170-025-14999-w",
+          "issn": "0268-3768",
+          "eissn": "1433-3015"
+        },
+        "keywords": {
+          "authorKeywords": [
+            "Generative AI",
+            "Smart materials",
+            "Shape-memory polymers",
+            "Self-healing materials",
+            "Variational autoencoder (VAE)",
+            "Generative adversarial network (GAN)"
+          ]
+        }
+      },
+      {
+        "uid": "WOS:001450895800007",
+        "title": "Development of Effective Analysis of a High Gain Triad Input Dual Output DC-DC Converter for Microgrid Application",
+        "types": [
+          "Article"
+        ],
+        "sourceTypes": [
+          "Article"
+        ],
+        "source": {
+          "sourceTitle": "INTERNATIONAL JOURNAL OF ENGINEERING",
+          "publishYear": 2025,
+          "publishMonth": "AUG",
+          "volume": "38",
+          "issue": "8",
+          "pages": {
+            "range": "1809-1819",
+            "begin": "1809",
+            "end": "1819",
+            "count": 11
+          }
+        },
+        "names": {
+          "authors": [
+            {
+              "displayName": "Patra, S.",
+              "wosStandard": "Patra, S",
+              "researcherId": "GLV-2758-2022"
+            },
+            {
+              "displayName": "Chatterjee, A.",
+              "wosStandard": "Chatterjee, A",
+              "researcherId": "MXD-5035-2025"
+            },
+            {
+              "displayName": "Patra, K. C.",
+              "wosStandard": "Patra, KC",
+              "researcherId": "LHW-1733-2024"
+            },
+            {
+              "displayName": "Thakre, K.",
+              "wosStandard": "Thakre, K",
+              "researcherId": "Q-9333-2016"
+            }
+          ]
+        },
+        "links": {
+          "record": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=mmcoe-faculty-publication-tracker&SrcAuth=WosAPI&KeyUT=WOS:001450895800007&DestLinkType=FullRecord&DestApp=WOS_CPL",
+          "references": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=mmcoe-faculty-publication-tracker&SrcAuth=WosAPI&KeyUT=WOS:001450895800007&DestLinkType=CitedReferences&DestApp=WOS",
+          "related": "https://www.webofscience.com/api/gateway?GWVersion=2&SrcApp=mmcoe-faculty-publication-tracker&SrcAuth=WosAPI&KeyUT=WOS:001450895800007&DestLinkType=RelatedRecords&DestApp=WOS_CPL"
+        },
+        "citations": [],
+        "identifiers": {
+          "doi": "10.5829/ije.2025.38.08b.07",
+          "issn": "1025-2495",
+          "eissn": "1735-9244"
+        },
+        "keywords": {
+          "authorKeywords": [
+            "Microgrids",
+            "High Gain DC-DC Converter",
+            "Triad Input Dual Output Converter",
+            "Stress Analysis",
+            "Loss Analysis"
+          ]
+        }
+      }
+    ]
+  }
+}

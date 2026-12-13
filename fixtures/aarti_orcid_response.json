@@ -1,0 +1,21 @@
+{
+  "fixture_note": "Synthetic schema-faithful offline fixture: the supplied workspace had no captured Aarti response. It encodes the user-reported 13 results and must never be used as a raw API capture.",
+  "response": {
+    "metadata": {"total": 13, "page": 1, "limit": 50},
+    "hits": [
+      {"uid":"WOS:AARTI0001","title":"Aarti fixture 1","source":{"publishYear":2020},"names":{"authors":[{"displayName":"Agarkar, Aarti","researcherId":"W-5372-2019"}]}},
+      {"uid":"WOS:AARTI0002","title":"Aarti fixture 2","source":{"publishYear":2020},"names":{"authors":[{"displayName":"Agarkar, Aarti Amod","researcherId":"W-5372-2019"}]}},
+      {"uid":"WOS:AARTI0003","title":"Aarti fixture 3","source":{"publishYear":2021},"names":{"authors":[{"displayName":"Amod Agarkar, Aarti","researcherId":"W-5372-2019"}]}},
+      {"uid":"WOS:AARTI0004","title":"Aarti fixture 4","source":{"publishYear":2021},"names":{"authors":[{"displayName":"Agarkar, Aarti","researcherId":"W-5372-2019"}]}},
+      {"uid":"WOS:AARTI0005","title":"Aarti fixture 5","source":{"publishYear":2022},"names":{"authors":[{"displayName":"Agarkar, Aarti Amod","researcherId":"W-5372-2019"}]}},
+      {"uid":"WOS:AARTI0006","title":"Aarti fixture 6","source":{"publishYear":2022},"names":{"authors":[{"displayName":"Amod Agarkar, Aarti","researcherId":"W-5372-2019"}]}},
+      {"uid":"WOS:AARTI0007","title":"Aarti fixture 7","source":{"publishYear":2023},"names":{"authors":[{"displayName":"Agarkar, Aarti","researcherId":"W-5372-2019"}]}},
+      {"uid":"WOS:AARTI0008","title":"Aarti fixture 8","source":{"publishYear":2023},"names":{"authors":[{"displayName":"Agarkar, Aarti Amod","researcherId":"W-5372-2019"}]}},
+      {"uid":"WOS:AARTI0009","title":"Aarti fixture 9","source":{"publishYear":2024},"names":{"authors":[{"displayName":"Amod Agarkar, Aarti","researcherId":"W-5372-2019"}]}},
+      {"uid":"WOS:AARTI0010","title":"Aarti fixture 10","source":{"publishYear":2024},"names":{"authors":[{"displayName":"Agarkar, Aarti","researcherId":"W-5372-2019"}]}},
+      {"uid":"WOS:AARTI0011","title":"Aarti fixture 11","source":{"publishYear":2025},"names":{"authors":[{"displayName":"Agarkar, Aarti Amod","researcherId":"W-5372-2019"}]}},
+      {"uid":"WOS:AARTI0012","title":"Aarti fixture 12","source":{"publishYear":2025},"names":{"authors":[{"displayName":"Amod Agarkar, Aarti","researcherId":"W-5372-2019"}]}},
+      {"uid":"WOS:AARTI0013","title":"Aarti fixture 13","source":{"publishYear":2026},"names":{"authors":[{"displayName":"Agarkar, Aarti","researcherId":"W-5372-2019"}]}}
+    ]
+  }
+}
