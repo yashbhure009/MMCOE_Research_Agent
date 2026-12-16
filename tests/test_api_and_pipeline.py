@@ -284,3 +284,35 @@ def test_faculty_master_never_modified(tmp_path):
     out = tmp_path / "output"; out.mkdir()
     agent.run_agent(master_rows()[:1], make_client(FakeSession(Resp(payload=KALPANA))), out)
     assert f.read_bytes() == before
+
+
+def test_incremental_merge_updates_existing_metadata_without_duplicates():
+    existing = [{"faculty_name":"Faculty A", "paper_title":"A Paper", "year":"2025",
+                "doi":"10.1234/ABC", "wos_accession_number":"WOS:0001",
+                "authors":"Author A", "cited_by":"NA", "verification_status":"VERIFIED",
+                "status":"VERIFIED"}]
+    fresh = [{"faculty_name":"Faculty A", "paper_title":"A Paper Updated", "year":"2025",
+              "doi":"10.1234/abc", "wos_accession_number":"WOS:0001",
+              "authors":"Author A; Author B", "cited_by":"4", "verification_status":"REVIEW",
+              "status":"REVIEW"},
+             {"faculty_name":"Faculty A", "paper_title":"New Paper", "year":"2026",
+              "doi":"10.9999/new", "wos_accession_number":"WOS:0002", "authors":"Author A"}]
+    merged = agent.merge_publications(existing, fresh)
+    assert len(merged) == 2
+    assert merged[0]["authors"] == "Author A; Author B"
+    assert merged[0]["cited_by"] == "4"
+    assert merged[0]["verification_status"] == "VERIFIED"
+    assert merged[1]["wos_accession_number"] == "WOS:0002"
+
+
+def test_incremental_mode_requeries_previously_complete_faculty(tmp_path):
+    out = tmp_path / "output"; out.mkdir()
+    rows = master_rows()[:1]
+    first = agent.run_agent(rows, make_client(FakeSession(Resp(payload=KALPANA))), out, run_id="FIRST")
+    assert first["publication_count"] == 11
+    second = agent.run_agent(rows, make_client(FakeSession(Resp(payload=KALPANA))), out,
+                             force=True, run_id="REFRESH", incremental=True)
+    assert second["publication_count"] == 11
+    audit = list(csv.DictReader((out / "clarivate_run_audit.csv").open(encoding="utf-8-sig")))[0]
+    assert audit["last_successful_scan_at"] != "NA"
+    assert audit["last_run_id"] == "REFRESH"
