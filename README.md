@@ -2,7 +2,7 @@
 
 An automated faculty publication discovery and metadata extraction agent built using the **Clarivate Web of Science (WoS) Starter API**.
 
-This agent is designed for MMCOE's multi-agent faculty research publication tracking system. It discovers publications using available researcher identifiers, validates author identity, extracts publication metadata and exports structured CSV and Excel files for integration with the central system.
+This agent is designed for MMCOE's multi-agent faculty research publication tracking system. It discovers publications using available researcher identifiers, validates author identity, extracts publication metadata, and exports structured CSV and Excel files for integration with the central system.
 
 ---
 
@@ -15,10 +15,13 @@ This agent is designed for MMCOE's multi-agent faculty research publication trac
 - Performs author-name matching and identity validation.
 - Discovers potential WoS Researcher IDs.
 - Separates verified publications from records requiring manual review.
-- Maintains a request ledger and faculty-level audit records.
-- Supports pagination and resumable execution.
-- Exports normalized CSV files and an Excel workbook.
-- Supports offline validation without making API requests.
+- Maintains an API request ledger and faculty-level audit records.
+- Supports pagination, incremental scanning and resumable execution.
+- Merges publication records while avoiding duplicates.
+- Preserves previously retrieved publication metadata during incremental updates.
+- Generates normalized CSV files and Excel workbooks automatically.
+- Generates separate journal and conference publication exports.
+- Supports offline reconciliation without making API requests.
 
 **Important:** The Starter API document search does not provide all researcher-profile metrics or complete citation histories. Unavailable values are represented as `NA` rather than fabricated.
 
@@ -58,6 +61,7 @@ Clarivate-WoS-Agent/
 │       └── faculty_validation.py
 │
 ├── tests/
+│   └── test_api_and_pipeline.py
 │
 ├── main.py
 ├── config.py
@@ -161,6 +165,7 @@ FACULTY_CSV=data/faculty_master.csv
 ```
 
 **Security:**
+
 - Never upload `.env` to GitHub.
 - Never share your API key.
 - Each teammate should configure their own authorized API key locally.
@@ -203,7 +208,7 @@ python main.py --help
 python -m pytest -v
 ```
 
-The tests validate the application's components and processing logic without requiring a live publication search.
+The tests validate application components and processing logic without requiring a live publication search.
 
 ### Step 3: Run a controlled faculty test
 
@@ -229,13 +234,21 @@ Replace the name with the faculty member you want to search for.
 python main.py --faculty-limit 0 --limit 50 --max-pages 5 --max-requests 50
 ```
 
-This processes all eligible faculty records, subject to the configured request budget and the availability of supported search identifiers.
+This processes eligible faculty records, subject to the configured request budget and availability of supported search identifiers.
 
-### Step 6: Resume an interrupted scan
+### Step 6: Run an incremental scan
+
+```bash
+python main.py --incremental --faculty-limit 0 --limit 50 --max-pages 5 --max-requests 50
+```
+
+Incremental scanning allows the agent to update publication records while preserving previously retrieved information and avoiding duplicate publications.
+
+### Step 7: Resume an interrupted scan
 
 Run the complete scan command again.
 
-The agent skips faculty members whose previous audit status is `COMPLETE`, avoiding unnecessary repeated API requests.
+The agent uses existing faculty audit records to avoid unnecessarily repeating searches for faculty members whose previous status is `COMPLETE`.
 
 To deliberately search completed faculty records again, use:
 
@@ -247,7 +260,7 @@ Use this option carefully because it can consume additional API quota.
 
 ---
 
-## 6. Offline Validation
+## 6. Offline Validation and Reconciliation
 
 The agent supports offline reconciliation of existing results.
 
@@ -263,11 +276,13 @@ Alternatively:
 python main.py --reconcile-existing
 ```
 
-This operation rebuilds validation outputs, audit summaries and the Excel workbook from existing output files.
+This operation reconciles existing results and regenerates the applicable exports and summaries using locally available data.
+
+Where saved raw API responses are available, they can be used to recover publication information without making new Clarivate API requests.
 
 **No Clarivate API requests are made during offline validation.**
 
-It is recommended to run offline validation after a scan to verify and reconcile the generated results.
+It is recommended to run offline validation after a scan to check and reconcile generated results.
 
 ---
 
@@ -277,13 +292,13 @@ The agent includes request controls to reduce unnecessary API usage.
 
 | Control | Behaviour |
 |---|---|
-| Minimum request interval | 1.2 seconds |
+| Minimum request interval | Configurable |
 | Default maximum requests per run | 50 |
-| Configurable request budget | Can be lowered, but not raised above 50 |
+| Configurable request budget | Can be lowered, but not raised above the configured maximum |
 | HTTP 429 handling | Stops safely |
 | Automatic aggressive retries | Disabled |
 | Request ledger | Maintains request history |
-| Resume support | Skips previously completed faculty |
+| Resume support | Uses previous faculty audit status |
 
 The actual request allowance also depends on the Clarivate API subscription associated with the API key.
 
@@ -297,14 +312,27 @@ After execution, generated files are stored in the `output/` directory.
 
 | Output file | Description |
 |---|---|
-| `clarivate_faculty_publications.csv` | Retrieved publication metadata |
-| `clarivate_faculty_profiles.csv` | Faculty profile information available from the API |
-| `clarivate_faculty_citation_history.csv` | Citation-history output |
-| `clarivate_discovered_identifiers.csv` | Newly discovered researcher identifiers and evidence |
+| `clarivate_output.csv` | Central-format publication export |
+| `clarivate_output.xlsx` | Consolidated workbook containing central output and supporting data sheets |
+| `clarivate_faculty_publications.csv` | Retrieved and normalized publication metadata |
+| `clarivate_wos_journal.csv` | Journal publication records |
+| `clarivate_wos_journal.xlsx` | Journal publication workbook |
+| `clarivate_wos_conference.csv` | Conference publication records |
+| `clarivate_wos_conference.xlsx` | Conference publication workbook |
+| `clarivate_discovered_identifiers.csv` | Newly discovered researcher identifiers and supporting evidence |
 | `clarivate_run_audit.csv` | Faculty-level search and processing status |
-| `clarivate_request_ledger.csv` | API request history |
+| `clarivate_request_ledger.csv` | Historical API request records |
 | `clarivate_run_summary.json` | Summary of the scan |
-| `clarivate_mmcoe_profile_data.xlsx` | Consolidated Excel workbook |
+| `clarivate_mmcoe_profile_data.xlsx` | Faculty profiles, publications, citation history and audit information |
+
+The consolidated `clarivate_output.xlsx` includes:
+
+- Central Output
+- Publications Raw
+- Faculty Profiles
+- Citation History
+- Run Audit
+- Discovered Identifiers
 
 Raw API response captures are stored under:
 
@@ -314,7 +342,7 @@ output/raw_api_responses/
 
 The agent preserves unavailable values as `NA`.
 
-The absence of citation metrics or profile information does not imply that a researcher has no citations or profile; it may indicate that the Starter API does not expose that information through the document search endpoint.
+The absence of citation metrics or profile information does not imply that a researcher has no citations or profile. It may indicate that the Starter API does not expose that information through the document search endpoint.
 
 ---
 
@@ -336,7 +364,7 @@ The faculty master remains unchanged unless an authorized person manually update
 
 ## 10. Testing with JSON Fixtures
 
-The repository contains two sample JSON API responses:
+The repository contains sample JSON API responses:
 
 - `aarti_orcid_response.json`
 - `kalpana_wos_response.json`
@@ -358,6 +386,7 @@ python -m pytest -v
 **Problem: API key missing**
 
 Check that:
+
 - `.env` exists in the project root.
 - `CLARIVATE_API_KEY` contains a valid key.
 - The key belongs to an application with an active API subscription.
@@ -394,7 +423,7 @@ The Starter API document search does not guarantee access to complete researcher
 - Clarivate Web of Science Starter API
 - Requests
 - Python-dotenv
-- Pandas-compatible CSV processing
+- Pandas
 - OpenPyXL
 - Pytest
 
@@ -419,9 +448,10 @@ The central agent can use these outputs for publication consolidation, deduplica
 1. Use only authorized Clarivate API credentials.
 2. Do not commit API keys or confidential faculty data.
 3. Review candidate identifiers before updating the faculty master.
-4. Preserve audit and request-ledger records.
+4. Preserve audit records, raw API responses and the request ledger.
 5. Run offline tests before live API searches.
 6. Do not interpret missing API data as proof that a publication, profile or citation does not exist.
+7. Avoid unnecessary full scans to conserve API quota.
 
 ---
 
